@@ -1,0 +1,5 @@
+name: "Critical System File Tampering Detected"
+severity: "CRITICAL"
+conditions:
+  event_type: "FIM_MODIFIED"
+action: "alert"

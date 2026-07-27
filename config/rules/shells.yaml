@@ -1,0 +1,6 @@
+name: "Interactive Shell Network Connection"
+severity: CRITICAL
+conditions:
+  event_type: "REVERSE_SHELL_NET"
+  process: "bash"
+action: "alert"
